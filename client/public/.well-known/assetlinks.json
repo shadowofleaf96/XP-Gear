@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ma.mk.greenville",
+      "sha256_cert_fingerprints": [
+        "40:E8:85:95:54:19:1E:03:64:29:9A:30:24:BB:23:2E:09:7B:3F:5A:FD:07:4E:1B:C3:0B:1E:C7:25:EC:E7:58"
+      ]
+    }
+  }
+]
